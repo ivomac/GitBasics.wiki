@@ -16,6 +16,10 @@
 
 ## 🧱 Content
 
+### 🔄 Git as Undo-Redo Tool
+- ⏪ **Undo History**: Undo-redo history in text editors
+- ✨ **Git analogy**: Git graph as undo history
+
 ### 🪣 Git Repository as a Graph
 - 📸 **Commits**: Nodes in a graph
 - 👉 **Branches**: Simple pointers to commits
